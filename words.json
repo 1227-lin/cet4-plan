@@ -1,0 +1,2513 @@
+[
+ {
+  "w": "elicit",
+  "ipa": "/iˈlɪsɪt/",
+  "pos": "v.",
+  "zh": "引出；探出",
+  "eg": "The lawyer tried to elicit the truth from the witness.",
+  "ezh": "律师试图从证人口中套出真相。",
+  "conf": "易混 illicit（非法的）"
+ },
+ {
+  "w": "illicit",
+  "ipa": "/ɪˈlɪsɪt/",
+  "pos": "adj.",
+  "zh": "非法的；违禁的",
+  "eg": "The police uncovered an illicit trade in wildlife.",
+  "ezh": "警方查获了一起非法的野生动物交易。",
+  "conf": "易混 elicit（引出）"
+ },
+ {
+  "w": "imminent",
+  "ipa": "/ˈɪmɪnənt/",
+  "pos": "adj.",
+  "zh": "即将发生的（多指危险）",
+  "eg": "The two countries are on the brink of an imminent war.",
+  "ezh": "两国濒临一场即将爆发的战争。",
+  "conf": "易混 eminent（杰出的）"
+ },
+ {
+  "w": "eminent",
+  "ipa": "/ˈemɪnənt/",
+  "pos": "adj.",
+  "zh": "杰出的；显赫的",
+  "eg": "She is an eminent scholar in the field of linguistics.",
+  "ezh": "她是语言学领域一位杰出的学者。",
+  "conf": "易混 imminent（迫近的）"
+ },
+ {
+  "w": "prominent",
+  "ipa": "/ˈprɒmɪnənt/",
+  "pos": "adj.",
+  "zh": "显著的；突出的；著名的",
+  "eg": "The issue has become increasingly prominent in public debate.",
+  "ezh": "这个问题在公共讨论中变得越来越突出。",
+  "conf": "易混 permanent（永久的）"
+ },
+ {
+  "w": "discreet",
+  "ipa": "/dɪˈskriːt/",
+  "pos": "adj.",
+  "zh": "谨慎的；慎重的",
+  "eg": "Please be discreet about this confidential information.",
+  "ezh": "请对这些机密信息保持谨慎。",
+  "conf": "易混 discrete（离散的）"
+ },
+ {
+  "w": "discrete",
+  "ipa": "/dɪˈskriːt/",
+  "pos": "adj.",
+  "zh": "分离的；不连续的；离散的",
+  "eg": "The process can be divided into several discrete stages.",
+  "ezh": "这个过程可以分为几个独立的阶段。",
+  "conf": "易混 discreet（谨慎的）"
+ },
+ {
+  "w": "principal",
+  "ipa": "/ˈprɪnsəpl/",
+  "pos": "adj./n.",
+  "zh": "主要的；校长",
+  "eg": "The principal reason for his failure is lack of preparation.",
+  "ezh": "他失败的主要原因是没有准备。",
+  "conf": "易混 principle（原则）"
+ },
+ {
+  "w": "principle",
+  "ipa": "/ˈprɪnsəpl/",
+  "pos": "n.",
+  "zh": "原则；原理",
+  "eg": "He refused to lie as a matter of principle.",
+  "ezh": "出于原则，他拒绝说谎。",
+  "conf": "易混 principal（主要的）"
+ },
+ {
+  "w": "stationary",
+  "ipa": "/ˈsteɪʃənri/",
+  "pos": "adj.",
+  "zh": "静止的；固定的",
+  "eg": "The car remained stationary at the traffic light.",
+  "ezh": "车在红绿灯前停着不动。",
+  "conf": "易混 stationery（文具）"
+ },
+ {
+  "w": "stationery",
+  "ipa": "/ˈsteɪʃənri/",
+  "pos": "n.",
+  "zh": "文具",
+  "eg": "The office supplies stationery to all employees.",
+  "ezh": "办公室给所有员工配发文具。",
+  "conf": "易混 stationary（静止的）"
+ },
+ {
+  "w": "complement",
+  "ipa": "/ˈkɒmplɪment/",
+  "pos": "v./n.",
+  "zh": "补充；补足物",
+  "eg": "The wine perfectly complements the meal.",
+  "ezh": "这款酒与这顿饭相得益彰。",
+  "conf": "易混 compliment（恭维）"
+ },
+ {
+  "w": "compliment",
+  "ipa": "/ˈkɒmplɪment/",
+  "pos": "n./v.",
+  "zh": "赞美；恭维",
+  "eg": "She received many compliments on her dress.",
+  "ezh": "她的连衣裙收到了很多赞美。",
+  "conf": "易混 complement（补充）"
+ },
+ {
+  "w": "adapt",
+  "ipa": "/əˈdæpt/",
+  "pos": "v.",
+  "zh": "适应；改编",
+  "eg": "Children adapt to new environments more quickly than adults.",
+  "ezh": "孩子比大人适应新环境更快。",
+  "conf": "易混 adopt（采纳）"
+ },
+ {
+  "w": "adopt",
+  "ipa": "/əˈdɒpt/",
+  "pos": "v.",
+  "zh": "采纳；收养",
+  "eg": "The company decided to adopt a new strategy.",
+  "ezh": "公司决定采用一项新策略。",
+  "conf": "易混 adapt（适应）"
+ },
+ {
+  "w": "adept",
+  "ipa": "/əˈdept/",
+  "pos": "adj.",
+  "zh": "熟练的；擅长的",
+  "eg": "She is adept at handling difficult customers.",
+  "ezh": "她很擅长应付难缠的顾客。",
+  "conf": "易混 adopt（采纳）"
+ },
+ {
+  "w": "affect",
+  "ipa": "/əˈfekt/",
+  "pos": "v.",
+  "zh": "影响；感动",
+  "eg": "The accident affected his ability to work.",
+  "ezh": "这场事故影响了他的工作能力。",
+  "conf": "易混 effect（效果）"
+ },
+ {
+  "w": "effect",
+  "ipa": "/ɪˈfekt/",
+  "pos": "n.",
+  "zh": "效果；影响",
+  "eg": "The medicine had an immediate effect on the pain.",
+  "ezh": "这药对疼痛立刻产生了效果。",
+  "conf": "易混 affect（影响）"
+ },
+ {
+  "w": "allusion",
+  "ipa": "/əˈluːʒn/",
+  "pos": "n.",
+  "zh": "暗指；典故",
+  "eg": "The poem makes an allusion to classical mythology.",
+  "ezh": "这首诗暗指古典神话。",
+  "conf": "易混 illusion（幻觉）"
+ },
+ {
+  "w": "illusion",
+  "ipa": "/ɪˈluːʒn/",
+  "pos": "n.",
+  "zh": "幻觉；错觉",
+  "eg": "The mirror creates the illusion of a larger room.",
+  "ezh": "镜子造成了房间更大的错觉。",
+  "conf": "易混 allusion（暗指）"
+ },
+ {
+  "w": "altitude",
+  "ipa": "/ˈæltɪtjuːd/",
+  "pos": "n.",
+  "zh": "海拔；高度",
+  "eg": "We had difficulty breathing at this altitude.",
+  "ezh": "在这个海拔我们呼吸有些困难。",
+  "conf": "易混 attitude（态度）"
+ },
+ {
+  "w": "attitude",
+  "ipa": "/ˈætɪtjuːd/",
+  "pos": "n.",
+  "zh": "态度；看法",
+  "eg": "His attitude toward the problem surprised everyone.",
+  "ezh": "他对问题的态度让所有人吃惊。",
+  "conf": "易混 altitude（海拔）"
+ },
+ {
+  "w": "altar",
+  "ipa": "/ˈɔːltə(r)/",
+  "pos": "n.",
+  "zh": "祭坛；圣坛",
+  "eg": "The couple were married at the altar.",
+  "ezh": "这对新人在圣坛前结婚。",
+  "conf": "易混 alter（改变）"
+ },
+ {
+  "w": "alter",
+  "ipa": "/ˈɔːltə(r)/",
+  "pos": "v.",
+  "zh": "改变；修改",
+  "eg": "The dress had to be altered to fit her.",
+  "ezh": "这条裙子得改一改才合她的身。",
+  "conf": "易混 altar（祭坛）"
+ },
+ {
+  "w": "immoral",
+  "ipa": "/ɪˈmɒrəl/",
+  "pos": "adj.",
+  "zh": "不道德的",
+  "eg": "It is immoral to exploit cheap labour.",
+  "ezh": "剥削廉价劳动力是不道德的。",
+  "conf": "易混 amoral（无道德概念的）"
+ },
+ {
+  "w": "amoral",
+  "ipa": "/eɪˈmɒrəl/",
+  "pos": "adj.",
+  "zh": "不分是非的；无道德观念的",
+  "eg": "Business is not an amoral activity.",
+  "ezh": "商业并不是一种没有道德意识的活动。",
+  "conf": "易混 immoral（不道德的）"
+ },
+ {
+  "w": "appraise",
+  "ipa": "/əˈpreɪz/",
+  "pos": "v.",
+  "zh": "评估；估价",
+  "eg": "The property was appraised at $500,000.",
+  "ezh": "这处房产被估价 50 万美元。",
+  "conf": "易混 apprise（告知）"
+ },
+ {
+  "w": "apprise",
+  "ipa": "/əˈpraɪz/",
+  "pos": "v.",
+  "zh": "通知；告知",
+  "eg": "Please apprise me of any changes promptly.",
+  "ezh": "有任何变化请及时告知我。",
+  "conf": "易混 appraise（评估）"
+ },
+ {
+  "w": "ascent",
+  "ipa": "/əˈsent/",
+  "pos": "n.",
+  "zh": "上升；攀登",
+  "eg": "The ascent to the summit took five hours.",
+  "ezh": "登顶花了五个小时。",
+  "conf": "易混 assent（同意）"
+ },
+ {
+  "w": "assent",
+  "ipa": "/əˈsent/",
+  "pos": "n./v.",
+  "zh": "同意；赞成",
+  "eg": "The board gave its assent to the proposal.",
+  "ezh": "董事会同意了这项提议。",
+  "conf": "易混 ascent（上升）"
+ },
+ {
+  "w": "oral",
+  "ipa": "/ˈɔːrəl/",
+  "pos": "adj.",
+  "zh": "口头的；口的",
+  "eg": "We will have an oral examination next week.",
+  "ezh": "下周我们有一场口试。",
+  "conf": "易混 aural（听觉的）"
+ },
+ {
+  "w": "aural",
+  "ipa": "/ˈɔːrəl/",
+  "pos": "adj.",
+  "zh": "听觉的",
+  "eg": "The music test measures aural skills.",
+  "ezh": "音乐测试测量的是听觉技能。",
+  "conf": "易混 oral（口头的）"
+ },
+ {
+  "w": "barren",
+  "ipa": "/ˈbærən/",
+  "pos": "adj.",
+  "zh": "贫瘠的；不育的",
+  "eg": "Nothing grows on this barren land.",
+  "ezh": "这片贫瘠的土地上什么也长不出来。",
+  "conf": "易混 baron（男爵）"
+ },
+ {
+  "w": "baron",
+  "ipa": "/ˈbærən/",
+  "pos": "n.",
+  "zh": "男爵；巨头",
+  "eg": "He became a media baron in the 1990s.",
+  "ezh": "他在 20 世纪 90 年代成为媒体巨头。",
+  "conf": "易混 barren（贫瘠的）"
+ },
+ {
+  "w": "bizarre",
+  "ipa": "/bɪˈzɑː(r)/",
+  "pos": "adj.",
+  "zh": "奇异的；古怪的",
+  "eg": "The story has a bizarre ending.",
+  "ezh": "这个故事有一个古怪的结尾。",
+  "conf": "易混 bazaar（集市）"
+ },
+ {
+  "w": "bazaar",
+  "ipa": "/bəˈzɑː(r)/",
+  "pos": "n.",
+  "zh": "集市；义卖市场",
+  "eg": "We bought spices at a local bazaar.",
+  "ezh": "我们在当地集市买了香料。",
+  "conf": "易混 bizarre（古怪的）"
+ },
+ {
+  "w": "berth",
+  "ipa": "/bɜːθ/",
+  "pos": "n.",
+  "zh": "铺位；泊位",
+  "eg": "I booked a lower berth on the night train.",
+  "ezh": "我订了夜班火车的下铺。",
+  "conf": "易混 birth（出生）"
+ },
+ {
+  "w": "breach",
+  "ipa": "/briːtʃ/",
+  "pos": "n./v.",
+  "zh": "违反；缺口",
+  "eg": "The company was accused of a breach of contract.",
+  "ezh": "公司被控违约。",
+  "conf": "易混 breech（臀部）"
+ },
+ {
+  "w": "bridal",
+  "ipa": "/ˈbraɪdl/",
+  "pos": "adj.",
+  "zh": "新娘的；婚礼的",
+  "eg": "The shop sells bridal gowns.",
+  "ezh": "这家店卖婚纱。",
+  "conf": "易混 bridle（马勒）"
+ },
+ {
+  "w": "bridle",
+  "ipa": "/ˈbraɪdl/",
+  "pos": "n.",
+  "zh": "马勒；缰绳",
+  "eg": "The horse wore a leather bridle.",
+  "ezh": "那匹马戴着皮质马勒。",
+  "conf": "易混 bridal（新娘的）"
+ },
+ {
+  "w": "broach",
+  "ipa": "/brəʊtʃ/",
+  "pos": "v.",
+  "zh": "提出（话题）",
+  "eg": "He was reluctant to broach the subject of money.",
+  "ezh": "他不愿意提起钱的话题。",
+  "conf": "易混 brooch（胸针）"
+ },
+ {
+  "w": "brooch",
+  "ipa": "/brəʊtʃ/",
+  "pos": "n.",
+  "zh": "胸针",
+  "eg": "She pinned a small brooch to her coat.",
+  "ezh": "她在外套上别了一枚小胸针。",
+  "conf": "易混 broach（提出话题）"
+ },
+ {
+  "w": "canvas",
+  "ipa": "/ˈkænvəs/",
+  "pos": "n.",
+  "zh": "帆布；画布",
+  "eg": "The artist stretched a canvas over a wooden frame.",
+  "ezh": "画家把画布绷在木框上。",
+  "conf": "易混 canvass（游说）"
+ },
+ {
+  "w": "canvass",
+  "ipa": "/ˈkænvəs/",
+  "pos": "v.",
+  "zh": "游说；拉票；征求意见",
+  "eg": "Volunteers canvassed the neighborhood before the election.",
+  "ezh": "选举前志愿者挨家挨户拉票。",
+  "conf": "易混 canvas（画布）"
+ },
+ {
+  "w": "censor",
+  "ipa": "/ˈsensə(r)/",
+  "pos": "v./n.",
+  "zh": "审查；删改",
+  "eg": "The film was heavily censored before release.",
+  "ezh": "这部电影上映前被大幅删改。",
+  "conf": "易混 censure（谴责）"
+ },
+ {
+  "w": "censure",
+  "ipa": "/ˈsenʃə(r)/",
+  "pos": "v./n.",
+  "zh": "谴责；严厉批评",
+  "eg": "The senator was censured for his remarks.",
+  "ezh": "那位参议员因言论受到谴责。",
+  "conf": "易混 censor（审查）"
+ },
+ {
+  "w": "cereal",
+  "ipa": "/ˈsɪəriəl/",
+  "pos": "n.",
+  "zh": "谷物；谷类食品",
+  "eg": "Whole-grain cereal is a healthy breakfast.",
+  "ezh": "全谷物麦片是健康的早餐。",
+  "conf": "易混 serial（连续的）"
+ },
+ {
+  "w": "serial",
+  "ipa": "/ˈsɪəriəl/",
+  "pos": "adj./n.",
+  "zh": "连续的；连载作品",
+  "eg": "The newspaper published the story in serial form.",
+  "ezh": "报纸以连载形式登了这个故事。",
+  "conf": "易混 cereal（谷物）"
+ },
+ {
+  "w": "chord",
+  "ipa": "/kɔːd/",
+  "pos": "n.",
+  "zh": "和弦；弦",
+  "eg": "The song begins with a major chord.",
+  "ezh": "这首歌以一个大调和弦开头。",
+  "conf": "易混 cord（绳子）"
+ },
+ {
+  "w": "cord",
+  "ipa": "/kɔːd/",
+  "pos": "n.",
+  "zh": "细绳；电线",
+  "eg": "She tied the parcel with a thick cord.",
+  "ezh": "她用粗绳把包裹捆好。",
+  "conf": "易混 chord（和弦）"
+ },
+ {
+  "w": "cite",
+  "ipa": "/saɪt/",
+  "pos": "v.",
+  "zh": "引用；引证",
+  "eg": "The author cites several studies to support her point.",
+  "ezh": "作者引用了多项研究来支持观点。",
+  "conf": "易混 site（地点）/ sight（视力）"
+ },
+ {
+  "w": "site",
+  "ipa": "/saɪt/",
+  "pos": "n.",
+  "zh": "地点；场所；网站",
+  "eg": "The new library will be built on this site.",
+  "ezh": "新图书馆将建在这个地点。",
+  "conf": "易混 cite（引用）"
+ },
+ {
+  "w": "clinch",
+  "ipa": "/klɪntʃ/",
+  "pos": "v.",
+  "zh": "最终确定；解决",
+  "eg": "The last goal clinched the win for us.",
+  "ezh": "最后一个球让我们锁定胜局。",
+  "conf": "易混 clench（握紧）"
+ },
+ {
+  "w": "clench",
+  "ipa": "/klentʃ/",
+  "pos": "v.",
+  "zh": "握紧；咬紧",
+  "eg": "He clenched his fist in anger.",
+  "ezh": "他愤怒地握紧了拳头。",
+  "conf": "易混 clinch（锁定）"
+ },
+ {
+  "w": "collusion",
+  "ipa": "/kəˈluːʒn/",
+  "pos": "n.",
+  "zh": "共谋；勾结",
+  "eg": "The two firms were suspected of collusion.",
+  "ezh": "两家公司涉嫌勾结。",
+  "conf": "易混 collision（碰撞）"
+ },
+ {
+  "w": "collision",
+  "ipa": "/kəˈlɪʒn/",
+  "pos": "n.",
+  "zh": "碰撞；冲突",
+  "eg": "The collision destroyed both vehicles.",
+  "ezh": "这次碰撞毁掉了两辆车。",
+  "conf": "易混 collusion（共谋）"
+ },
+ {
+  "w": "commend",
+  "ipa": "/kəˈmend/",
+  "pos": "v.",
+  "zh": "赞扬；推荐",
+  "eg": "The judge commended her for her bravery.",
+  "ezh": "法官赞扬了她的勇敢。",
+  "conf": "易混 command（命令）"
+ },
+ {
+  "w": "confidant",
+  "ipa": "/ˈkɒnfɪdænt/",
+  "pos": "n.",
+  "zh": "知己；密友",
+  "eg": "He was her closest confidant for years.",
+  "ezh": "多年来他是她最亲密的知己。",
+  "conf": "易混 confident（自信的）"
+ },
+ {
+  "w": "confident",
+  "ipa": "/ˈkɒnfɪdənt/",
+  "pos": "adj.",
+  "zh": "自信的；确信的",
+  "eg": "She felt confident about the interview.",
+  "ezh": "她对面试很有信心。",
+  "conf": "易混 confidant（知己）"
+ },
+ {
+  "w": "conserve",
+  "ipa": "/kənˈsɜːv/",
+  "pos": "v.",
+  "zh": "保护；节约",
+  "eg": "We must conserve water in dry seasons.",
+  "ezh": "旱季我们必须节约用水。",
+  "conf": "易混 converse（交谈）"
+ },
+ {
+  "w": "converse",
+  "ipa": "/kənˈvɜːs/",
+  "pos": "v./adj.",
+  "zh": "交谈；相反的",
+  "eg": "They conversed quietly in the corner.",
+  "ezh": "他们在角落里低声交谈。",
+  "conf": "易混 conserve（保护）"
+ },
+ {
+  "w": "contempt",
+  "ipa": "/kənˈtempt/",
+  "pos": "n.",
+  "zh": "轻视；蔑视",
+  "eg": "She looked at him with contempt.",
+  "ezh": "她轻蔑地看着他。",
+  "conf": "易混 content（内容）"
+ },
+ {
+  "w": "continual",
+  "ipa": "/kənˈtɪnjuəl/",
+  "pos": "adj.",
+  "zh": "频繁的；断断续续的",
+  "eg": "Continual interruptions made it hard to concentrate.",
+  "ezh": "不断的打扰让人难以集中。",
+  "conf": "易混 continuous（连续不断的）"
+ },
+ {
+  "w": "continuous",
+  "ipa": "/kənˈtɪnjuəs/",
+  "pos": "adj.",
+  "zh": "连续不断的",
+  "eg": "The machine makes a continuous noise.",
+  "ezh": "这台机器发出连续不断的噪音。",
+  "conf": "易混 continual（反复的）"
+ },
+ {
+  "w": "corps",
+  "ipa": "/kɔː(r)/",
+  "pos": "n.",
+  "zh": "军团；兵种；队",
+  "eg": "He joined the peace corps after graduation.",
+  "ezh": "毕业后他加入了和平队。",
+  "conf": "易混 corpse（尸体）"
+ },
+ {
+  "w": "corpse",
+  "ipa": "/kɔːps/",
+  "pos": "n.",
+  "zh": "尸体",
+  "eg": "The police found a corpse in the river.",
+  "ezh": "警方在河里发现了一具尸体。",
+  "conf": "易混 corps（军团）"
+ },
+ {
+  "w": "council",
+  "ipa": "/ˈkaʊnsl/",
+  "pos": "n.",
+  "zh": "委员会；议会",
+  "eg": "The city council voted for the new park.",
+  "ezh": "市议会投票支持建新公园。",
+  "conf": "易混 counsel（忠告）"
+ },
+ {
+  "w": "counsel",
+  "ipa": "/ˈkaʊnsl/",
+  "pos": "n./v.",
+  "zh": "忠告；法律顾问",
+  "eg": "She sought counsel from an experienced lawyer.",
+  "ezh": "她向一位经验丰富的律师求助。",
+  "conf": "易混 council（议会）"
+ },
+ {
+  "w": "credible",
+  "ipa": "/ˈkredəbl/",
+  "pos": "adj.",
+  "zh": "可信的；可靠的",
+  "eg": "There is no credible evidence for that claim.",
+  "ezh": "这个说法没有可信的证据。",
+  "conf": "易混 creditable（值得赞扬的）"
+ },
+ {
+  "w": "creditable",
+  "ipa": "/ˈkredɪtəbl/",
+  "pos": "adj.",
+  "zh": "值得赞扬的；可称许的",
+  "eg": "She made a creditable attempt at the difficult task.",
+  "ezh": "面对这项难任务，她的尝试值得称许。",
+  "conf": "易混 credible（可信的）"
+ },
+ {
+  "w": "credulous",
+  "ipa": "/ˈkredjələs/",
+  "pos": "adj.",
+  "zh": "轻信的",
+  "eg": "He was credulous enough to believe the rumour.",
+  "ezh": "他轻信到相信了那个谣言。",
+  "conf": "易混 credible（可信的）"
+ },
+ {
+  "w": "cue",
+  "ipa": "/kjuː/",
+  "pos": "n./v.",
+  "zh": "提示；暗示",
+  "eg": "The actor waited for his cue to enter.",
+  "ezh": "演员等着提示进场。",
+  "conf": "易混 queue（排队）"
+ },
+ {
+  "w": "queue",
+  "ipa": "/kjuː/",
+  "pos": "n./v.",
+  "zh": "队列；排队",
+  "eg": "There was a long queue at the ticket office.",
+  "ezh": "售票处排着长队。",
+  "conf": "易混 cue（提示）"
+ },
+ {
+  "w": "currant",
+  "ipa": "/ˈkʌrənt/",
+  "pos": "n.",
+  "zh": "醋栗；葡萄干",
+  "eg": "She baked a currant cake.",
+  "ezh": "她烤了个葡萄干蛋糕。",
+  "conf": "易混 current（当前的）"
+ },
+ {
+  "w": "current",
+  "ipa": "/ˈkʌrənt/",
+  "pos": "adj./n.",
+  "zh": "当前的；水流；电流",
+  "eg": "The current situation is quite serious.",
+  "ezh": "当前形势相当严峻。",
+  "conf": "易混 currant（醋栗）"
+ },
+ {
+  "w": "dairy",
+  "ipa": "/ˈdeəri/",
+  "pos": "n.",
+  "zh": "乳品店；奶制品业",
+  "eg": "He gave up dairy products for a month.",
+  "ezh": "他戒了一个月的奶制品。",
+  "conf": "易混 diary（日记）"
+ },
+ {
+  "w": "diary",
+  "ipa": "/ˈdaɪəri/",
+  "pos": "n.",
+  "zh": "日记",
+  "eg": "She writes in her diary every night.",
+  "ezh": "她每晚写日记。",
+  "conf": "易混 dairy（乳品）"
+ },
+ {
+  "w": "decent",
+  "ipa": "/ˈdiːsnt/",
+  "pos": "adj.",
+  "zh": "体面的；相当好的",
+  "eg": "He finally found a decent job.",
+  "ezh": "他终于找到了一份体面的工作。",
+  "conf": "易混 descent（下降）"
+ },
+ {
+  "w": "descent",
+  "ipa": "/dɪˈsent/",
+  "pos": "n.",
+  "zh": "下降；血统",
+  "eg": "The plane began its descent into the city.",
+  "ezh": "飞机开始向城市下降。",
+  "conf": "易混 decent（体面的）"
+ },
+ {
+  "w": "dissent",
+  "ipa": "/dɪˈsent/",
+  "pos": "n./v.",
+  "zh": "异议；不同意",
+  "eg": "Several members voiced their dissent.",
+  "ezh": "几位成员表达了异议。",
+  "conf": "易混 descent（下降）"
+ },
+ {
+  "w": "defer",
+  "ipa": "/dɪˈfɜː(r)/",
+  "pos": "v.",
+  "zh": "推迟；服从",
+  "eg": "They decided to defer the meeting until next week.",
+  "ezh": "他们决定把会议推迟到下周。",
+  "conf": "易混 differ（不同）"
+ },
+ {
+  "w": "differ",
+  "ipa": "/ˈdɪfə(r)/",
+  "pos": "v.",
+  "zh": "不同；相异",
+  "eg": "The two designs differ only in colour.",
+  "ezh": "这两个设计只在颜色上不同。",
+  "conf": "易混 defer（推迟）"
+ },
+ {
+  "w": "defuse",
+  "ipa": "/ˌdiːˈfjuːz/",
+  "pos": "v.",
+  "zh": "平息；拆除引信",
+  "eg": "The manager tried to defuse the conflict.",
+  "ezh": "经理试图平息冲突。",
+  "conf": "易混 diffuse（扩散）"
+ },
+ {
+  "w": "diffuse",
+  "ipa": "/dɪˈfjuːz/",
+  "pos": "v./adj.",
+  "zh": "扩散；散漫的",
+  "eg": "The news diffused quickly through the town.",
+  "ezh": "消息很快在镇上传开。",
+  "conf": "易混 defuse（平息）"
+ },
+ {
+  "w": "demur",
+  "ipa": "/dɪˈmɜː(r)/",
+  "pos": "v.",
+  "zh": "表示异议；反对",
+  "eg": "She demurred at the suggestion.",
+  "ezh": "她对这一建议表示异议。",
+  "conf": "易混 demure（端庄的）"
+ },
+ {
+  "w": "demure",
+  "ipa": "/dɪˈmjʊə(r)/",
+  "pos": "adj.",
+  "zh": "端庄的；腼腆的",
+  "eg": "She gave a demure smile.",
+  "ezh": "她腼腆地笑了笑。",
+  "conf": "易混 demur（异议）"
+ },
+ {
+  "w": "deprecate",
+  "ipa": "/ˈdeprəkeɪt/",
+  "pos": "v.",
+  "zh": "反对；不赞成",
+  "eg": "The committee deprecates any form of discrimination.",
+  "ezh": "委员会不赞成任何形式的歧视。",
+  "conf": "易混 depreciate（贬值）"
+ },
+ {
+  "w": "depreciate",
+  "ipa": "/dɪˈpriːʃieɪt/",
+  "pos": "v.",
+  "zh": "贬值；折旧",
+  "eg": "The car depreciates quickly after purchase.",
+  "ezh": "这辆车买来后贬值很快。",
+  "conf": "易混 deprecate（反对）"
+ },
+ {
+  "w": "dessert",
+  "ipa": "/dɪˈzɜːt/",
+  "pos": "n.",
+  "zh": "甜点",
+  "eg": "We had ice cream for dessert.",
+  "ezh": "我们甜点吃的是冰淇淋。",
+  "conf": "易混 desert（沙漠）"
+ },
+ {
+  "w": "desert",
+  "ipa": "/ˈdezət/",
+  "pos": "n./v.",
+  "zh": "沙漠；抛弃",
+  "eg": "He crossed the desert alone.",
+  "ezh": "他独自穿越了沙漠。",
+  "conf": "易混 dessert（甜点）"
+ },
+ {
+  "w": "device",
+  "ipa": "/dɪˈvaɪs/",
+  "pos": "n.",
+  "zh": "装置；设备",
+  "eg": "The device measures air quality.",
+  "ezh": "这个装置测量空气质量。",
+  "conf": "易混 devise（设计）"
+ },
+ {
+  "w": "devise",
+  "ipa": "/dɪˈvaɪz/",
+  "pos": "v.",
+  "zh": "设计；想出",
+  "eg": "They devised a new method to solve the problem.",
+  "ezh": "他们想出了解决问题的新方法。",
+  "conf": "易混 device（装置）"
+ },
+ {
+  "w": "detract",
+  "ipa": "/dɪˈtrækt/",
+  "pos": "v.",
+  "zh": "减损；贬低",
+  "eg": "The poor lighting detracts from the room’s beauty.",
+  "ezh": "糟糕的灯光减损了房间的美感。",
+  "conf": "易混 distract（分心）"
+ },
+ {
+  "w": "distract",
+  "ipa": "/dɪˈstrækt/",
+  "pos": "v.",
+  "zh": "使分心",
+  "eg": "The noise distracted me from my work.",
+  "ezh": "噪音让我无法专心工作。",
+  "conf": "易混 detract（减损）"
+ },
+ {
+  "w": "dispense",
+  "ipa": "/dɪˈspens/",
+  "pos": "v.",
+  "zh": "分配；施行；免除",
+  "eg": "The machine dispenses coffee in seconds.",
+  "ezh": "这台机器几秒钟就能出咖啡。",
+  "conf": "易混 disperse（驱散）"
+ },
+ {
+  "w": "disperse",
+  "ipa": "/dɪˈspɜːs/",
+  "pos": "v.",
+  "zh": "分散；驱散",
+  "eg": "The crowd dispersed after the concert.",
+  "ezh": "音乐会后人群散去了。",
+  "conf": "易混 dispense（分配）"
+ },
+ {
+  "w": "dual",
+  "ipa": "/ˈdjuːəl/",
+  "pos": "adj.",
+  "zh": "双重的；双的",
+  "eg": "The building serves a dual purpose.",
+  "ezh": "这座建筑有双重用途。",
+  "conf": "易混 duel（决斗）"
+ },
+ {
+  "w": "duel",
+  "ipa": "/ˈdjuːəl/",
+  "pos": "n./v.",
+  "zh": "决斗",
+  "eg": "They fought a duel over a matter of honour.",
+  "ezh": "他们为了名誉进行了一场决斗。",
+  "conf": "易混 dual（双重的）"
+ },
+ {
+  "w": "eligible",
+  "ipa": "/ˈelɪdʒəbl/",
+  "pos": "adj.",
+  "zh": "有资格的；合格的",
+  "eg": "Only full-time students are eligible for the grant.",
+  "ezh": "只有全日制学生有资格申请这项补助。",
+  "conf": "易混 illegible（难辨认的）"
+ },
+ {
+  "w": "illegible",
+  "ipa": "/ɪˈledʒəbl/",
+  "pos": "adj.",
+  "zh": "难以辨认的",
+  "eg": "His handwriting is almost illegible.",
+  "ezh": "他的字迹几乎无法辨认。",
+  "conf": "易混 eligible（有资格的）"
+ },
+ {
+  "w": "elude",
+  "ipa": "/ɪˈluːd/",
+  "pos": "v.",
+  "zh": "躲避；使理解不了",
+  "eg": "The answer eluded him for weeks.",
+  "ezh": "这个答案让他想了几周都没想出来。",
+  "conf": "易混 allude（暗指）"
+ },
+ {
+  "w": "allude",
+  "ipa": "/əˈluːd/",
+  "pos": "v.",
+  "zh": "暗指；提及",
+  "eg": "He alluded to the problem without naming it.",
+  "ezh": "他暗示了这个问题，但没有点名。",
+  "conf": "易混 elude（躲避）"
+ },
+ {
+  "w": "emigrate",
+  "ipa": "/ˈemɪɡreɪt/",
+  "pos": "v.",
+  "zh": "移居国外",
+  "eg": "Her family emigrated to Canada in the 1980s.",
+  "ezh": "她家在 20 世纪 80 年代移居加拿大。",
+  "conf": "易混 immigrate（移入）"
+ },
+ {
+  "w": "immigrate",
+  "ipa": "/ˈɪmɪɡreɪt/",
+  "pos": "v.",
+  "zh": "移入；移民入境",
+  "eg": "Many doctors immigrate to the country each year.",
+  "ezh": "每年有很多医生移民到这个国家。",
+  "conf": "易混 emigrate（移出）"
+ },
+ {
+  "w": "envelop",
+  "ipa": "/ɪnˈveləp/",
+  "pos": "v.",
+  "zh": "包围；笼罩",
+  "eg": "Fog enveloped the whole village.",
+  "ezh": "雾气笼罩了整个村庄。",
+  "conf": "易混 envelope（信封）"
+ },
+ {
+  "w": "envelope",
+  "ipa": "/ˈenvələʊp/",
+  "pos": "n.",
+  "zh": "信封",
+  "eg": "She sealed the envelope and mailed it.",
+  "ezh": "她把信封封好寄了出去。",
+  "conf": "易混 envelop（笼罩）"
+ },
+ {
+  "w": "epitaph",
+  "ipa": "/ˈepɪtɑːf/",
+  "pos": "n.",
+  "zh": "墓志铭",
+  "eg": "The poet wrote his own epitaph.",
+  "ezh": "诗人给自己写了墓志铭。",
+  "conf": "易混 epithet（绰号）"
+ },
+ {
+  "w": "epithet",
+  "ipa": "/ˈepɪθet/",
+  "pos": "n.",
+  "zh": "绰号；形容词",
+  "eg": "The king was given the epithet ‘the Wise’.",
+  "ezh": "国王得到了“智者”这个称号。",
+  "conf": "易混 epitaph（墓志铭）"
+ },
+ {
+  "w": "equitable",
+  "ipa": "/ˈekwɪtəbl/",
+  "pos": "adj.",
+  "zh": "公平的；公正的",
+  "eg": "We need an equitable distribution of resources.",
+  "ezh": "我们需要公平的资源分配。",
+  "conf": "易混 equable（平和的）"
+ },
+ {
+  "w": "equable",
+  "ipa": "/ˈekwəbl/",
+  "pos": "adj.",
+  "zh": "平稳的；温和的",
+  "eg": "He has an equable temperament.",
+  "ezh": "他性情平和。",
+  "conf": "易混 equitable（公平的）"
+ },
+ {
+  "w": "excerpt",
+  "ipa": "/ˈeksɜːpt/",
+  "pos": "n.",
+  "zh": "摘录；片段",
+  "eg": "The magazine published an excerpt from her novel.",
+  "ezh": "杂志刊登了她小说的节选。",
+  "conf": "易混 except（除…之外）"
+ },
+ {
+  "w": "expedite",
+  "ipa": "/ˈekspədaɪt/",
+  "pos": "v.",
+  "zh": "加快；促成",
+  "eg": "The company promised to expedite the delivery.",
+  "ezh": "公司承诺加快送货。",
+  "conf": "易混 expedient（权宜的）"
+ },
+ {
+  "w": "expedient",
+  "ipa": "/ɪkˈspiːdiənt/",
+  "pos": "adj./n.",
+  "zh": "权宜的；权宜之计",
+  "eg": "It was expedient to accept the offer.",
+  "ezh": "接受这个提议是权宜之计。",
+  "conf": "易混 expedite（加快）"
+ },
+ {
+  "w": "explicit",
+  "ipa": "/ɪkˈsplɪsɪt/",
+  "pos": "adj.",
+  "zh": "明确的；直言的",
+  "eg": "The instructions are explicit and easy to follow.",
+  "ezh": "说明书明确易懂。",
+  "conf": "易混 implicit（含蓄的）"
+ },
+ {
+  "w": "implicit",
+  "ipa": "/ɪmˈplɪsɪt/",
+  "pos": "adj.",
+  "zh": "含蓄的；暗含的",
+  "eg": "There was implicit criticism in his words.",
+  "ezh": "他的话里暗含批评。",
+  "conf": "易混 explicit（明确的）"
+ },
+ {
+  "w": "extant",
+  "ipa": "/ekˈstænt/",
+  "pos": "adj.",
+  "zh": "现存的；尚存的",
+  "eg": "Only a few copies of the book are extant.",
+  "ezh": "这本书现存只有几本。",
+  "conf": "易混 extent（程度）"
+ },
+ {
+  "w": "extent",
+  "ipa": "/ɪkˈstent/",
+  "pos": "n.",
+  "zh": "程度；范围",
+  "eg": "To some extent, I agree with you.",
+  "ezh": "在某种程度上，我同意你。",
+  "conf": "易混 extant（现存的）"
+ },
+ {
+  "w": "faction",
+  "ipa": "/ˈfækʃn/",
+  "pos": "n.",
+  "zh": "派别；小集团",
+  "eg": "The party split into two rival factions.",
+  "ezh": "该党分裂成两个对立的派别。",
+  "conf": "易混 fraction（分数）"
+ },
+ {
+  "w": "fraction",
+  "ipa": "/ˈfrækʃn/",
+  "pos": "n.",
+  "zh": "分数；小部分",
+  "eg": "Only a small fraction of the students failed.",
+  "ezh": "只有一小部分学生不及格。",
+  "conf": "易混 faction（派别）"
+ },
+ {
+  "w": "faint",
+  "ipa": "/feɪnt/",
+  "pos": "adj./v.",
+  "zh": "微弱的；昏倒",
+  "eg": "We heard a faint sound in the distance.",
+  "ezh": "我们听到远处有微弱的声音。",
+  "conf": "易混 feint（佯攻）"
+ },
+ {
+  "w": "feint",
+  "ipa": "/feɪnt/",
+  "pos": "n./v.",
+  "zh": "佯攻；伪装",
+  "eg": "The boxer made a feint to the left.",
+  "ezh": "拳击手向左做了一个佯攻。",
+  "conf": "易混 faint（微弱的）"
+ },
+ {
+  "w": "farther",
+  "ipa": "/ˈfɑːðə(r)/",
+  "pos": "adv./adj.",
+  "zh": "更远",
+  "eg": "We walked farther than we had planned.",
+  "ezh": "我们走得比计划更远。",
+  "conf": "易混 further（进一步）"
+ },
+ {
+  "w": "further",
+  "ipa": "/ˈfɜːðə(r)/",
+  "pos": "adv./adj.",
+  "zh": "进一步；更多的",
+  "eg": "We need further information before deciding.",
+  "ezh": "决定前我们需要更多信息。",
+  "conf": "易混 farther（更远）"
+ },
+ {
+  "w": "flare",
+  "ipa": "/fleə(r)/",
+  "pos": "v./n.",
+  "zh": "闪耀；火焰；发怒",
+  "eg": "The fire flared up suddenly.",
+  "ezh": "火突然旺了起来。",
+  "conf": "易混 flair（天赋）"
+ },
+ {
+  "w": "flair",
+  "ipa": "/fleə(r)/",
+  "pos": "n.",
+  "zh": "天赋；才气",
+  "eg": "She has a flair for languages.",
+  "ezh": "她有语言天赋。",
+  "conf": "易混 flare（闪耀）"
+ },
+ {
+  "w": "flaunt",
+  "ipa": "/flɔːnt/",
+  "pos": "v.",
+  "zh": "炫耀",
+  "eg": "He likes to flaunt his wealth.",
+  "ezh": "他喜欢炫耀自己的财富。",
+  "conf": "易混 flout（蔑视）"
+ },
+ {
+  "w": "flout",
+  "ipa": "/flaʊt/",
+  "pos": "v.",
+  "zh": "藐视；公然违抗",
+  "eg": "They flouted the safety rules.",
+  "ezh": "他们公然无视安全规定。",
+  "conf": "易混 flaunt（炫耀）"
+ },
+ {
+  "w": "flounder",
+  "ipa": "/ˈflaʊndə(r)/",
+  "pos": "v.",
+  "zh": "挣扎；不知所措",
+  "eg": "He floundered for an answer.",
+  "ezh": "他窘迫地不知如何回答。",
+  "conf": "易混 founder（创始人）"
+ },
+ {
+  "w": "founder",
+  "ipa": "/ˈfaʊndə(r)/",
+  "pos": "n./v.",
+  "zh": "创始人；沉没",
+  "eg": "The ship foundered in a storm.",
+  "ezh": "那艘船在暴风雨中沉没了。",
+  "conf": "易混 flounder（挣扎）"
+ },
+ {
+  "w": "foul",
+  "ipa": "/faʊl/",
+  "pos": "adj./n.",
+  "zh": "污浊的；恶臭的；犯规",
+  "eg": "There was a foul smell in the kitchen.",
+  "ezh": "厨房里有一股臭味。",
+  "conf": "易混 fowl（家禽）"
+ },
+ {
+  "w": "fowl",
+  "ipa": "/faʊl/",
+  "pos": "n.",
+  "zh": "家禽；禽肉",
+  "eg": "The farmer keeps fowl in the yard.",
+  "ezh": "农夫在院子里养家禽。",
+  "conf": "易混 foul（恶臭的）"
+ },
+ {
+  "w": "gauge",
+  "ipa": "/ɡeɪdʒ/",
+  "pos": "v./n.",
+  "zh": "测量；判断；量规",
+  "eg": "It is hard to gauge public opinion.",
+  "ezh": "民意很难估量。",
+  "conf": "易混 gouge（凿）"
+ },
+ {
+  "w": "genre",
+  "ipa": "/ˈʒɒnrə/",
+  "pos": "n.",
+  "zh": "类型；体裁",
+  "eg": "Science fiction is a popular genre.",
+  "ezh": "科幻是受欢迎的一种体裁。",
+  "conf": "易混 gene（基因）"
+ },
+ {
+  "w": "glare",
+  "ipa": "/ɡleə(r)/",
+  "pos": "v./n.",
+  "zh": "怒视；眩光",
+  "eg": "The sun glared off the water.",
+  "ezh": "太阳在水面上发出强光。",
+  "conf": "易混 glance（一瞥）"
+ },
+ {
+  "w": "glance",
+  "ipa": "/ɡlɑːns/",
+  "pos": "v./n.",
+  "zh": "一瞥；扫视",
+  "eg": "She glanced at her watch.",
+  "ezh": "她瞥了一眼手表。",
+  "conf": "易混 glare（怒视）"
+ },
+ {
+  "w": "glaze",
+  "ipa": "/ɡleɪz/",
+  "pos": "v./n.",
+  "zh": "上釉；使光亮；釉",
+  "eg": "The pottery was glazed in blue.",
+  "ezh": "陶器上了蓝色的釉。",
+  "conf": "易混 graze（放牧）"
+ },
+ {
+  "w": "graze",
+  "ipa": "/ɡreɪz/",
+  "pos": "v.",
+  "zh": "放牧；吃草；擦伤",
+  "eg": "Cows grazed in the field.",
+  "ezh": "牛在田野里吃草。",
+  "conf": "易混 glaze（上釉）"
+ },
+ {
+  "w": "gospel",
+  "ipa": "/ˈɡɒspl/",
+  "pos": "n.",
+  "zh": "福音；信条",
+  "eg": "He believes the gospel of hard work.",
+  "ezh": "他信奉努力工作的信条。",
+  "conf": "易混 gossip（闲话）"
+ },
+ {
+  "w": "gossip",
+  "ipa": "/ˈɡɒsɪp/",
+  "pos": "n./v.",
+  "zh": "闲话；说闲话",
+  "eg": "She loves to gossip about her neighbours.",
+  "ezh": "她喜欢说邻居的闲话。",
+  "conf": "易混 gospel（福音）"
+ },
+ {
+  "w": "grate",
+  "ipa": "/ɡreɪt/",
+  "pos": "v.",
+  "zh": "磨碎；使烦恼",
+  "eg": "His loud voice grated on her nerves.",
+  "ezh": "他大声的嗓音让她心烦。",
+  "conf": "易混 great（伟大的）"
+ },
+ {
+  "w": "grisly",
+  "ipa": "/ˈɡrɪzli/",
+  "pos": "adj.",
+  "zh": "可怕的；恐怖的",
+  "eg": "The police described a grisly scene.",
+  "ezh": "警方描述了一个可怕的现场。",
+  "conf": "易混 grizzly（灰熊）"
+ },
+ {
+  "w": "grizzly",
+  "ipa": "/ˈɡrɪzli/",
+  "pos": "n./adj.",
+  "zh": "灰熊；灰白色的",
+  "eg": "We saw a grizzly bear in the distance.",
+  "ezh": "我们远远看见一只灰熊。",
+  "conf": "易混 grisly（可怕的）"
+ },
+ {
+  "w": "hail",
+  "ipa": "/heɪl/",
+  "pos": "n./v.",
+  "zh": "冰雹；欢呼；招呼",
+  "eg": "The storm brought heavy hail.",
+  "ezh": "暴风雨带来了大颗冰雹。",
+  "conf": "易混 hale（健壮的）"
+ },
+ {
+  "w": "hale",
+  "ipa": "/heɪl/",
+  "pos": "adj.",
+  "zh": "健壮的；矍铄的",
+  "eg": "Despite his age, he is still hale and hearty.",
+  "ezh": "尽管年事已高，他仍然精神矍铄。",
+  "conf": "易混 hail（冰雹）"
+ },
+ {
+  "w": "hallowed",
+  "ipa": "/ˈhæləʊd/",
+  "pos": "adj.",
+  "zh": "神圣的；受尊崇的",
+  "eg": "They stood on hallowed ground.",
+  "ezh": "他们站在神圣的土地上。",
+  "conf": "易混 hollow（空的）"
+ },
+ {
+  "w": "hollow",
+  "ipa": "/ˈhɒləʊ/",
+  "pos": "adj.",
+  "zh": "空的；空洞的",
+  "eg": "The tree trunk was completely hollow.",
+  "ezh": "树干完全是空的。",
+  "conf": "易混 hallowed（神圣的）"
+ },
+ {
+  "w": "heal",
+  "ipa": "/hiːl/",
+  "pos": "v.",
+  "zh": "治愈；愈合",
+  "eg": "The wound healed quickly.",
+  "ezh": "伤口很快愈合了。",
+  "conf": "易混 heel（脚后跟）"
+ },
+ {
+  "w": "heel",
+  "ipa": "/hiːl/",
+  "pos": "n.",
+  "zh": "脚后跟；鞋跟",
+  "eg": "She wore high heels.",
+  "ezh": "她穿着高跟鞋。",
+  "conf": "易混 heal（治愈）"
+ },
+ {
+  "w": "herd",
+  "ipa": "/hɜːd/",
+  "pos": "n./v.",
+  "zh": "兽群；人群；放牧",
+  "eg": "A herd of cattle crossed the road.",
+  "ezh": "一群牛穿过马路。",
+  "conf": "易混 heard（听到）"
+ },
+ {
+  "w": "hoard",
+  "ipa": "/hɔːd/",
+  "pos": "v./n.",
+  "zh": "囤积；贮藏",
+  "eg": "People hoarded food during the crisis.",
+  "ezh": "危机期间人们囤积食物。",
+  "conf": "易混 horde（一大群）"
+ },
+ {
+  "w": "horde",
+  "ipa": "/hɔːd/",
+  "pos": "n.",
+  "zh": "一大群；游牧部落",
+  "eg": "Hordes of tourists visit the city each summer.",
+  "ezh": "每年夏天成群的游客造访这座城市。",
+  "conf": "易混 hoard（囤积）"
+ },
+ {
+  "w": "holy",
+  "ipa": "/ˈhəʊli/",
+  "pos": "adj.",
+  "zh": "神圣的",
+  "eg": "The temple is a holy site for many people.",
+  "ezh": "这座寺庙对许多人来说是圣地。",
+  "conf": "易混 wholly（完全地）"
+ },
+ {
+  "w": "wholly",
+  "ipa": "/ˈhəʊlli/",
+  "pos": "adv.",
+  "zh": "完全地；全部地",
+  "eg": "I wholly agree with your plan.",
+  "ezh": "我完全同意你的计划。",
+  "conf": "易混 holy（神圣的）"
+ },
+ {
+  "w": "hostile",
+  "ipa": "/ˈhɒstaɪl/",
+  "pos": "adj.",
+  "zh": "敌对的；不友好的",
+  "eg": "The crowd turned hostile toward the speaker.",
+  "ezh": "人群对演讲者变得敌视。",
+  "conf": "易混 hostel（旅社）"
+ },
+ {
+  "w": "hostel",
+  "ipa": "/ˈhɒstl/",
+  "pos": "n.",
+  "zh": "旅社；宿舍",
+  "eg": "We stayed in a youth hostel during the trip.",
+  "ezh": "旅行期间我们住在青年旅社。",
+  "conf": "易混 hostile（敌对的）"
+ },
+ {
+  "w": "idle",
+  "ipa": "/ˈaɪdl/",
+  "pos": "adj./v.",
+  "zh": "空闲的；懒散的；闲混",
+  "eg": "The machines stood idle for weeks.",
+  "ezh": "这些机器闲置了几周。",
+  "conf": "易混 idol（偶像）"
+ },
+ {
+  "w": "idol",
+  "ipa": "/ˈaɪdl/",
+  "pos": "n.",
+  "zh": "偶像；神像",
+  "eg": "The young singer is a pop idol.",
+  "ezh": "这位年轻歌手是流行偶像。",
+  "conf": "易混 idle（空闲的）"
+ },
+ {
+  "w": "immune",
+  "ipa": "/ɪˈmjuːn/",
+  "pos": "adj.",
+  "zh": "免疫的；不受影响的",
+  "eg": "No one is immune to criticism.",
+  "ezh": "没有人能免受批评。",
+  "conf": "易混 immunize（接种疫苗）"
+ },
+ {
+  "w": "imperative",
+  "ipa": "/ɪmˈperətɪv/",
+  "pos": "adj./n.",
+  "zh": "必要的；命令的；祈使语",
+  "eg": "It is imperative that we act now.",
+  "ezh": "我们必须立即行动。",
+  "conf": "易混 imperious（专横的）"
+ },
+ {
+  "w": "imperious",
+  "ipa": "/ɪmˈpɪəriəs/",
+  "pos": "adj.",
+  "zh": "专横的；傲慢的",
+  "eg": "She gave an imperious wave of her hand.",
+  "ezh": "她专横地挥了挥手。",
+  "conf": "易混 imperative（必要的）"
+ },
+ {
+  "w": "impudent",
+  "ipa": "/ˈɪmpjədənt/",
+  "pos": "adj.",
+  "zh": "无礼的；放肆的",
+  "eg": "The impudent boy talked back to his teacher.",
+  "ezh": "这个无礼的男孩跟老师顶嘴。",
+  "conf": "易混 imprudent（轻率的）"
+ },
+ {
+  "w": "imprudent",
+  "ipa": "/ɪmˈpruːdənt/",
+  "pos": "adj.",
+  "zh": "轻率的；不谨慎的",
+  "eg": "It would be imprudent to invest all your money.",
+  "ezh": "把全部的钱都投进去是轻率的。",
+  "conf": "易混 impudent（无礼的）"
+ },
+ {
+  "w": "incentive",
+  "ipa": "/ɪnˈsentɪv/",
+  "pos": "n.",
+  "zh": "激励；刺激",
+  "eg": "Tax cuts provide an incentive to invest.",
+  "ezh": "减税为投资提供了激励。",
+  "conf": "易混 incense（香；激怒）"
+ },
+ {
+  "w": "incense",
+  "ipa": "/ˈɪnsens/",
+  "pos": "n./v.",
+  "zh": "香；激怒",
+  "eg": "The room smelled of incense.",
+  "ezh": "房间里有股香的味道。",
+  "conf": "易混 incentive（激励）"
+ },
+ {
+  "w": "incessant",
+  "ipa": "/ɪnˈsesnt/",
+  "pos": "adj.",
+  "zh": "不断的；不停的",
+  "eg": "I could not work with the incessant noise.",
+  "ezh": "那不停的噪音让我无法工作。",
+  "conf": "易混 insistent（坚持的）"
+ },
+ {
+  "w": "insistent",
+  "ipa": "/ɪnˈsɪstənt/",
+  "pos": "adj.",
+  "zh": "坚持的；急切的",
+  "eg": "She was insistent that we stay for dinner.",
+  "ezh": "她坚持要我们留下吃晚饭。",
+  "conf": "易混 incessant（不断的）"
+ },
+ {
+  "w": "incite",
+  "ipa": "/ɪnˈsaɪt/",
+  "pos": "v.",
+  "zh": "煽动；激起",
+  "eg": "He was accused of inciting violence.",
+  "ezh": "他被指控煽动暴力。",
+  "conf": "易混 insight（洞察力）"
+ },
+ {
+  "w": "insight",
+  "ipa": "/ˈɪnsaɪt/",
+  "pos": "n.",
+  "zh": "洞察力；见解",
+  "eg": "Her book offers a fresh insight into society.",
+  "ezh": "她的书提供了对社会的新见解。",
+  "conf": "易混 incite（煽动）"
+ },
+ {
+  "w": "indict",
+  "ipa": "/ɪnˈdaɪt/",
+  "pos": "v.",
+  "zh": "起诉；控告",
+  "eg": "He was indicted on two counts of fraud.",
+  "ezh": "他被控两项欺诈罪。",
+  "conf": "易混 indite（写作）"
+ },
+ {
+  "w": "ingenious",
+  "ipa": "/ɪnˈdʒiːniəs/",
+  "pos": "adj.",
+  "zh": "巧妙的；有独创性的",
+  "eg": "It was an ingenious solution to the problem.",
+  "ezh": "那是个巧妙的问题解决方法。",
+  "conf": "易混 ingenuous（天真的）"
+ },
+ {
+  "w": "ingenuous",
+  "ipa": "/ɪnˈdʒenjuəs/",
+  "pos": "adj.",
+  "zh": "天真的；单纯的",
+  "eg": "He gave an ingenuous smile.",
+  "ezh": "他露出天真的微笑。",
+  "conf": "易混 ingenious（巧妙的）"
+ },
+ {
+  "w": "inhibit",
+  "ipa": "/ɪnˈhɪbɪt/",
+  "pos": "v.",
+  "zh": "抑制；阻碍",
+  "eg": "Fear can inhibit personal growth.",
+  "ezh": "恐惧会阻碍个人成长。",
+  "conf": "易混 inhabit（居住）"
+ },
+ {
+  "w": "inhabit",
+  "ipa": "/ɪnˈhæbɪt/",
+  "pos": "v.",
+  "zh": "居住于；栖息于",
+  "eg": "Many species inhabit the rainforest.",
+  "ezh": "许多物种栖息在雨林里。",
+  "conf": "易混 inhibit（抑制）"
+ },
+ {
+  "w": "innate",
+  "ipa": "/ɪˈneɪt/",
+  "pos": "adj.",
+  "zh": "天生的；固有的",
+  "eg": "Children have an innate curiosity about the world.",
+  "ezh": "孩子对世界有与生俱来的好奇。",
+  "conf": "易混 inert（惰性的）"
+ },
+ {
+  "w": "inert",
+  "ipa": "/ɪˈnɜːt/",
+  "pos": "adj.",
+  "zh": "惰性的；不活泼的",
+  "eg": "Helium is an inert gas.",
+  "ezh": "氦是一种惰性气体。",
+  "conf": "易混 innate（天生的）"
+ },
+ {
+  "w": "insidious",
+  "ipa": "/ɪnˈsɪdiəs/",
+  "pos": "adj.",
+  "zh": "潜伏的；阴险的",
+  "eg": "The disease has an insidious onset.",
+  "ezh": "这种病起病隐匿。",
+  "conf": "易混 invidious（令人反感的）"
+ },
+ {
+  "w": "invidious",
+  "ipa": "/ɪnˈvɪdiəs/",
+  "pos": "adj.",
+  "zh": "惹人嫉妒的；令人反感的",
+  "eg": "It is invidious to compare the two.",
+  "ezh": "把两者作比较是会招人反感的。",
+  "conf": "易混 insidious（潜伏的）"
+ },
+ {
+  "w": "ensure",
+  "ipa": "/ɪnˈʃʊə(r)/",
+  "pos": "v.",
+  "zh": "确保；保证",
+  "eg": "Please ensure that the door is locked.",
+  "ezh": "请确保门锁好了。",
+  "conf": "易混 insure（投保）/ assure（使确信）"
+ },
+ {
+  "w": "insure",
+  "ipa": "/ɪnˈʃʊə(r)/",
+  "pos": "v.",
+  "zh": "给…投保",
+  "eg": "He insured his house against fire.",
+  "ezh": "他给房子保了火险。",
+  "conf": "易混 ensure（确保）"
+ },
+ {
+  "w": "assure",
+  "ipa": "/əˈʃʊə(r)/",
+  "pos": "v.",
+  "zh": "使确信；保证",
+  "eg": "I assure you that everything will be fine.",
+  "ezh": "我向你保证一切都会好起来。",
+  "conf": "易混 ensure（确保）"
+ },
+ {
+  "w": "intimate",
+  "ipa": "/ˈɪntɪmət/",
+  "pos": "adj.",
+  "zh": "亲密的；私人的",
+  "eg": "They are intimate friends.",
+  "ezh": "他们是密友。",
+  "conf": "易混 intimidate（恐吓）"
+ },
+ {
+  "w": "intimidate",
+  "ipa": "/ɪnˈtɪmɪdeɪt/",
+  "pos": "v.",
+  "zh": "恐吓；威胁",
+  "eg": "They tried to intimidate the witness.",
+  "ezh": "他们试图恐吓证人。",
+  "conf": "易混 intimate（亲密的）"
+ },
+ {
+  "w": "kernel",
+  "ipa": "/ˈkɜːnl/",
+  "pos": "n.",
+  "zh": "核心；果仁",
+  "eg": "There is a kernel of truth in the story.",
+  "ezh": "这个故事里有一点真相。",
+  "conf": "易混 colonel（上校）"
+ },
+ {
+  "w": "colonel",
+  "ipa": "/ˈkɜːnl/",
+  "pos": "n.",
+  "zh": "上校",
+  "eg": "The colonel commanded the regiment.",
+  "ezh": "上校指挥这个团。",
+  "conf": "易混 kernel（核心）"
+ },
+ {
+  "w": "knave",
+  "ipa": "/neɪv/",
+  "pos": "n.",
+  "zh": "无赖；恶棍",
+  "eg": "The knave cheated the old man.",
+  "ezh": "那无赖骗了老人。",
+  "conf": "易混 nave（教堂中殿）"
+ },
+ {
+  "w": "liable",
+  "ipa": "/ˈlaɪəbl/",
+  "pos": "adj.",
+  "zh": "有责任的；易于…的",
+  "eg": "He is liable for the damage.",
+  "ezh": "他对损坏负有责任。",
+  "conf": "易混 libel（诽谤）"
+ },
+ {
+  "w": "libel",
+  "ipa": "/ˈlaɪbl/",
+  "pos": "n./v.",
+  "zh": "诽谤；诽谤罪",
+  "eg": "The company sued the newspaper for libel.",
+  "ezh": "公司起诉报社诽谤。",
+  "conf": "易混 liable（有责任的）"
+ },
+ {
+  "w": "lightening",
+  "ipa": "/ˈlaɪtnɪŋ/",
+  "pos": "n.",
+  "zh": "减轻；变亮",
+  "eg": "The lightening of her workload made her happy.",
+  "ezh": "工作量的减轻让她很开心。",
+  "conf": "易混 lightning（闪电）"
+ },
+ {
+  "w": "lightning",
+  "ipa": "/ˈlaɪtnɪŋ/",
+  "pos": "n.",
+  "zh": "闪电",
+  "eg": "A flash of lightning lit the sky.",
+  "ezh": "一道闪电照亮了天空。",
+  "conf": "易混 lightening（减轻）"
+ },
+ {
+  "w": "literal",
+  "ipa": "/ˈlɪtərəl/",
+  "pos": "adj.",
+  "zh": "字面的；逐字的",
+  "eg": "That is the literal meaning of the word.",
+  "ezh": "那是这个词的字面意思。",
+  "conf": "易混 littoral（沿海的）"
+ },
+ {
+  "w": "loath",
+  "ipa": "/ləʊθ/",
+  "pos": "adj.",
+  "zh": "厌恶的；不情愿的",
+  "eg": "He was loath to admit his mistake.",
+  "ezh": "他不情愿承认错误。",
+  "conf": "易混 loathe（厌恶 v.）"
+ },
+ {
+  "w": "loathe",
+  "ipa": "/ləʊð/",
+  "pos": "v.",
+  "zh": "厌恶；憎恨",
+  "eg": "She loathes working late.",
+  "ezh": "她讨厌加班。",
+  "conf": "易混 loath（不情愿的）"
+ },
+ {
+  "w": "luxurious",
+  "ipa": "/lʌɡˈʒʊəriəs/",
+  "pos": "adj.",
+  "zh": "奢华的；豪华的",
+  "eg": "They stayed in a luxurious hotel.",
+  "ezh": "他们住在一家豪华酒店。",
+  "conf": "易混 luxuriant（繁茂的）"
+ },
+ {
+  "w": "luxuriant",
+  "ipa": "/lʌɡˈʒʊəriənt/",
+  "pos": "adj.",
+  "zh": "繁茂的；茂盛的",
+  "eg": "The garden had luxuriant vegetation.",
+  "ezh": "花园里植被茂密。",
+  "conf": "易混 luxurious（奢华的）"
+ },
+ {
+  "w": "martial",
+  "ipa": "/ˈmɑːʃl/",
+  "pos": "adj.",
+  "zh": "军事的；尚武的",
+  "eg": "The country declared martial law.",
+  "ezh": "该国宣布了戒严。",
+  "conf": "易混 marshal（元帅）"
+ },
+ {
+  "w": "marshal",
+  "ipa": "/ˈmɑːʃl/",
+  "pos": "n./v.",
+  "zh": "元帅；集结；整理",
+  "eg": "He marshalled his facts before speaking.",
+  "ezh": "发言前他整理了事实。",
+  "conf": "易混 martial（军事的）"
+ },
+ {
+  "w": "meddle",
+  "ipa": "/ˈmedl/",
+  "pos": "v.",
+  "zh": "干涉；插手",
+  "eg": "Do not meddle in other people’s affairs.",
+  "ezh": "不要插手别人的事。",
+  "conf": "易混 medal（奖牌）"
+ },
+ {
+  "w": "medal",
+  "ipa": "/ˈmedl/",
+  "pos": "n.",
+  "zh": "奖牌；勋章",
+  "eg": "She won a gold medal in the race.",
+  "ezh": "她在赛跑中赢得一枚金牌。",
+  "conf": "易混 meddle（干涉）"
+ },
+ {
+  "w": "median",
+  "ipa": "/ˈmiːdiən/",
+  "pos": "adj./n.",
+  "zh": "中间的；中位数",
+  "eg": "The median age of the group was 30.",
+  "ezh": "该组的年龄中位数是 30 岁。",
+  "conf": "易混 medium（媒介）"
+ },
+ {
+  "w": "mettle",
+  "ipa": "/ˈmetl/",
+  "pos": "n.",
+  "zh": "勇气；精神状态",
+  "eg": "The task tested his mettle.",
+  "ezh": "这项任务考验了他的勇气。",
+  "conf": "易混 metal（金属）"
+ },
+ {
+  "w": "minor",
+  "ipa": "/ˈmaɪnə(r)/",
+  "pos": "adj./n.",
+  "zh": "次要的；较小的；未成年人",
+  "eg": "The problem is of minor importance.",
+  "ezh": "这个问题不太重要。",
+  "conf": "易混 miner（矿工）"
+ },
+ {
+  "w": "morale",
+  "ipa": "/məˈrɑːl/",
+  "pos": "n.",
+  "zh": "士气；斗志",
+  "eg": "The team’s morale was low after the defeat.",
+  "ezh": "失败后全队士气低落。",
+  "conf": "易混 moral（道德的）"
+ },
+ {
+  "w": "moral",
+  "ipa": "/ˈmɒrəl/",
+  "pos": "adj./n.",
+  "zh": "道德的；寓意",
+  "eg": "The story has a clear moral.",
+  "ezh": "这个故事有明确的寓意。",
+  "conf": "易混 morale（士气）"
+ },
+ {
+  "w": "naval",
+  "ipa": "/ˈneɪvl/",
+  "pos": "adj.",
+  "zh": "海军的",
+  "eg": "The base is under naval control.",
+  "ezh": "这个基地由海军控制。",
+  "conf": "易混 navel（肚脐）"
+ },
+ {
+  "w": "navel",
+  "ipa": "/ˈneɪvl/",
+  "pos": "n.",
+  "zh": "肚脐",
+  "eg": "The baby has a small navel.",
+  "ezh": "婴儿有个小肚脐。",
+  "conf": "易混 naval（海军的）"
+ },
+ {
+  "w": "officious",
+  "ipa": "/əˈfɪʃəs/",
+  "pos": "adj.",
+  "zh": "爱管闲事的；好指挥的",
+  "eg": "The officious clerk demanded more papers.",
+  "ezh": "那个爱管事的职员又要了更多材料。",
+  "conf": "易混 official（官方的）"
+ },
+ {
+  "w": "official",
+  "ipa": "/əˈfɪʃl/",
+  "pos": "adj./n.",
+  "zh": "官方的；官员",
+  "eg": "The official report was published yesterday.",
+  "ezh": "官方报告昨天发布了。",
+  "conf": "易混 officious（爱管闲事的）"
+ },
+ {
+  "w": "palate",
+  "ipa": "/ˈpælət/",
+  "pos": "n.",
+  "zh": "上颚；味觉；品味",
+  "eg": "The dish is pleasing to the palate.",
+  "ezh": "这道菜很合口味。",
+  "conf": "易混 palette（调色板）"
+ },
+ {
+  "w": "palette",
+  "ipa": "/ˈpælət/",
+  "pos": "n.",
+  "zh": "调色板；色系",
+  "eg": "The artist mixed colours on her palette.",
+  "ezh": "画家在调色板上调色。",
+  "conf": "易混 palate（品味）"
+ },
+ {
+  "w": "peak",
+  "ipa": "/piːk/",
+  "pos": "n./v.",
+  "zh": "山峰；顶峰；达到峰值",
+  "eg": "Traffic peaks in the morning rush hour.",
+  "ezh": "早高峰时交通达到峰值。",
+  "conf": "易混 peek（偷看）/ pique（怨恨）"
+ },
+ {
+  "w": "peek",
+  "ipa": "/piːk/",
+  "pos": "v.",
+  "zh": "偷看；瞥一眼",
+  "eg": "She peeked through the curtains.",
+  "ezh": "她从窗帘后偷偷看了一眼。",
+  "conf": "易混 peak（顶峰）"
+ },
+ {
+  "w": "pique",
+  "ipa": "/piːk/",
+  "pos": "n./v.",
+  "zh": "怨恨；使恼怒；激起",
+  "eg": "The news piqued my curiosity.",
+  "ezh": "这个消息激起了我的好奇。",
+  "conf": "易混 peak（顶峰）"
+ },
+ {
+  "w": "pedal",
+  "ipa": "/ˈpedl/",
+  "pos": "n./v.",
+  "zh": "踏板；踩踏板",
+  "eg": "He pushed hard on the pedal.",
+  "ezh": "他用力踩下踏板。",
+  "conf": "易混 peddle（叫卖）"
+ },
+ {
+  "w": "peddle",
+  "ipa": "/ˈpedl/",
+  "pos": "v.",
+  "zh": "叫卖；兜售；散布",
+  "eg": "He peddled fruit in the street.",
+  "ezh": "他在街上叫卖水果。",
+  "conf": "易混 pedal（踏板）"
+ },
+ {
+  "w": "personnel",
+  "ipa": "/ˌpɜːsəˈnel/",
+  "pos": "n.",
+  "zh": "人事；员工",
+  "eg": "All personnel must wear badges.",
+  "ezh": "所有员工都必须佩戴工牌。",
+  "conf": "易混 personal（个人的）"
+ },
+ {
+  "w": "personal",
+  "ipa": "/ˈpɜːsənl/",
+  "pos": "adj.",
+  "zh": "个人的；私人的",
+  "eg": "This is my personal opinion.",
+  "ezh": "这是我个人的看法。",
+  "conf": "易混 personnel（人事）"
+ },
+ {
+  "w": "phase",
+  "ipa": "/feɪz/",
+  "pos": "n.",
+  "zh": "阶段；时期",
+  "eg": "The project is in its final phase.",
+  "ezh": "这个项目进入最后阶段。",
+  "conf": "易混 phrase（短语）"
+ },
+ {
+  "w": "phrase",
+  "ipa": "/freɪz/",
+  "pos": "n.",
+  "zh": "短语；说法",
+  "eg": "That is a common English phrase.",
+  "ezh": "那是个常见的英语短语。",
+  "conf": "易混 phase（阶段）"
+ },
+ {
+  "w": "plumb",
+  "ipa": "/plʌm/",
+  "pos": "adv./v.",
+  "zh": "垂直地；探究",
+  "eg": "The walls are not quite plumb.",
+  "ezh": "这些墙不太垂直。",
+  "conf": "易混 plum（李子）"
+ },
+ {
+  "w": "plum",
+  "ipa": "/plʌm/",
+  "pos": "n.",
+  "zh": "李子；梅子",
+  "eg": "The plum trees blossom in spring.",
+  "ezh": "李树在春天开花。",
+  "conf": "易混 plumb（垂直的）"
+ },
+ {
+  "w": "pore",
+  "ipa": "/pɔː(r)/",
+  "pos": "n./v.",
+  "zh": "毛孔；钻研",
+  "eg": "He pored over the documents for hours.",
+  "ezh": "他钻研文件好几个小时。",
+  "conf": "易混 pour（倾倒）"
+ },
+ {
+  "w": "pray",
+  "ipa": "/preɪ/",
+  "pos": "v.",
+  "zh": "祈祷；祈求",
+  "eg": "She prayed for her son’s safety.",
+  "ezh": "她祈祷儿子平安。",
+  "conf": "易混 prey（猎物）"
+ },
+ {
+  "w": "prey",
+  "ipa": "/preɪ/",
+  "pos": "n./v.",
+  "zh": "猎物；捕食",
+  "eg": "The lion caught its prey.",
+  "ezh": "狮子抓住了猎物。",
+  "conf": "易混 pray（祈祷）"
+ },
+ {
+  "w": "prescribe",
+  "ipa": "/prɪˈskraɪb/",
+  "pos": "v.",
+  "zh": "开处方；规定",
+  "eg": "The doctor prescribed some medicine for her cough.",
+  "ezh": "医生给她开了止咳药。",
+  "conf": "易混 proscribe（禁止）"
+ },
+ {
+  "w": "proscribe",
+  "ipa": "/prəʊˈskraɪb/",
+  "pos": "v.",
+  "zh": "禁止；排斥",
+  "eg": "The law proscribes the sale of such drugs.",
+  "ezh": "法律禁止销售此类药物。",
+  "conf": "易混 prescribe（开处方）"
+ },
+ {
+  "w": "profit",
+  "ipa": "/ˈprɒfɪt/",
+  "pos": "n./v.",
+  "zh": "利润；获利",
+  "eg": "The company made a large profit this year.",
+  "ezh": "公司今年赚了一大笔利润。",
+  "conf": "易混 prophet（先知）"
+ },
+ {
+  "w": "prophet",
+  "ipa": "/ˈprɒfɪt/",
+  "pos": "n.",
+  "zh": "先知；预言者",
+  "eg": "The prophet foretold the city’s fall.",
+  "ezh": "先知预言了这座城市的陷落。",
+  "conf": "易混 profit（利润）"
+ },
+ {
+  "w": "reign",
+  "ipa": "/reɪn/",
+  "pos": "v./n.",
+  "zh": "统治；统治时期",
+  "eg": "The queen reigned for sixty years.",
+  "ezh": "女王统治了六十年。",
+  "conf": "易混 rein（缰绳）"
+ },
+ {
+  "w": "rein",
+  "ipa": "/reɪn/",
+  "pos": "n./v.",
+  "zh": "缰绳；控制",
+  "eg": "She pulled on the reins to stop the horse.",
+  "ezh": "她拉缰绳让马停下。",
+  "conf": "易混 reign（统治）"
+ },
+ {
+  "w": "raise",
+  "ipa": "/reɪz/",
+  "pos": "v./n.",
+  "zh": "提高；抚养；筹集",
+  "eg": "They raised money for the school.",
+  "ezh": "他们为学校筹款。",
+  "conf": "易混 raze（夷平）"
+ },
+ {
+  "w": "raze",
+  "ipa": "/reɪz/",
+  "pos": "v.",
+  "zh": "夷为平地；彻底摧毁",
+  "eg": "The old building was razed to make room for a mall.",
+  "ezh": "老楼被夷平以建商场。",
+  "conf": "易混 raise（提高）"
+ },
+ {
+  "w": "recipe",
+  "ipa": "/ˈresəpi/",
+  "pos": "n.",
+  "zh": "食谱；秘诀",
+  "eg": "She gave me her recipe for chocolate cake.",
+  "ezh": "她把巧克力蛋糕的食谱给了我。",
+  "conf": "易混 receipt（收据）"
+ },
+ {
+  "w": "receipt",
+  "ipa": "/rɪˈsiːt/",
+  "pos": "n.",
+  "zh": "收据",
+  "eg": "Please keep the receipt for your purchase.",
+  "ezh": "请保留你的购物收据。",
+  "conf": "易混 recipe（食谱）"
+ },
+ {
+  "w": "rectify",
+  "ipa": "/ˈrektɪfaɪ/",
+  "pos": "v.",
+  "zh": "纠正；矫正",
+  "eg": "We must rectify the mistake as soon as possible.",
+  "ezh": "我们必须尽快纠正这个错误。",
+  "conf": ""
+ },
+ {
+  "w": "refute",
+  "ipa": "/rɪˈfjuːt/",
+  "pos": "v.",
+  "zh": "反驳；驳斥",
+  "eg": "The scientist refuted the theory with new evidence.",
+  "ezh": "科学家用新证据驳倒了这个理论。",
+  "conf": ""
+ },
+ {
+  "w": "render",
+  "ipa": "/ˈrendə(r)/",
+  "pos": "v.",
+  "zh": "使成为；提供；表现",
+  "eg": "The injury rendered him unable to walk.",
+  "ezh": "伤势使他无法行走。",
+  "conf": ""
+ },
+ {
+  "w": "rhythm",
+  "ipa": "/ˈrɪðəm/",
+  "pos": "n.",
+  "zh": "节奏；韵律",
+  "eg": "The song has a catchy rhythm.",
+  "ezh": "这首歌节奏很抓耳。",
+  "conf": "易混 rhyme（押韵）"
+ },
+ {
+  "w": "rhyme",
+  "ipa": "/raɪm/",
+  "pos": "n./v.",
+  "zh": "押韵；韵脚",
+  "eg": "These two words rhyme with each other.",
+  "ezh": "这两个词押韵。",
+  "conf": "易混 rhythm（节奏）"
+ },
+ {
+  "w": "route",
+  "ipa": "/ruːt/",
+  "pos": "n.",
+  "zh": "路线；途径",
+  "eg": "We took the shortest route to the airport.",
+  "ezh": "我们走了去机场最短的路线。",
+  "conf": "易混 root（根）"
+ },
+ {
+  "w": "root",
+  "ipa": "/ruːt/",
+  "pos": "n.",
+  "zh": "根；根源",
+  "eg": "Money is the root of many problems.",
+  "ezh": "钱是许多问题的根源。",
+  "conf": "易混 route（路线）"
+ },
+ {
+  "w": "seize",
+  "ipa": "/siːz/",
+  "pos": "v.",
+  "zh": "抓住；夺取",
+  "eg": "He seized the chance to study abroad.",
+  "ezh": "他抓住了出国留学的机会。",
+  "conf": "易混 cease（停止）"
+ },
+ {
+  "w": "cease",
+  "ipa": "/siːs/",
+  "pos": "v.",
+  "zh": "停止；终止",
+  "eg": "The company ceased production last year.",
+  "ezh": "公司去年停止了生产。",
+  "conf": "易混 seize（抓住）"
+ },
+ {
+  "w": "shear",
+  "ipa": "/ʃɪə(r)/",
+  "pos": "v.",
+  "zh": "剪（羊毛）；剪切",
+  "eg": "The sheep are sheared once a year.",
+  "ezh": "这些羊每年剪一次毛。",
+  "conf": "易混 sheer（纯粹的）"
+ },
+ {
+  "w": "sheer",
+  "ipa": "/ʃɪə(r)/",
+  "pos": "adj.",
+  "zh": "纯粹的；陡峭的；十足的",
+  "eg": "It was sheer luck that we met.",
+  "ezh": "我们相遇纯属运气。",
+  "conf": "易混 shear（剪）"
+ },
+ {
+  "w": "slight",
+  "ipa": "/slaɪt/",
+  "pos": "adj.",
+  "zh": "轻微的；细小的",
+  "eg": "There has been a slight increase in prices.",
+  "ezh": "价格略有上涨。",
+  "conf": "易混 sleight（技巧）"
+ },
+ {
+  "w": "sleight",
+  "ipa": "/slaɪt/",
+  "pos": "n.",
+  "zh": "技巧；戏法",
+  "eg": "He is a master of sleight of hand.",
+  "ezh": "他是手法戏法的行家。",
+  "conf": "易混 slight（轻微的）"
+ },
+ {
+  "w": "soar",
+  "ipa": "/sɔː(r)/",
+  "pos": "v.",
+  "zh": "猛增；翱翔",
+  "eg": "Prices soared during the winter.",
+  "ezh": "冬季价格飞涨。",
+  "conf": "易混 sore（疼痛的）"
+ },
+ {
+  "w": "sore",
+  "ipa": "/sɔː(r)/",
+  "pos": "adj.",
+  "zh": "疼痛的；恼火的",
+  "eg": "I have a sore throat.",
+  "ezh": "我喉咙痛。",
+  "conf": "易混 soar（猛增）"
+ },
+ {
+  "w": "stake",
+  "ipa": "/steɪk/",
+  "pos": "n./v.",
+  "zh": "桩；股份；利害关系；打赌",
+  "eg": "The company has a large stake in the project.",
+  "ezh": "公司在这个项目中有很大利益。",
+  "conf": "易混 steak（牛排）"
+ },
+ {
+  "w": "steak",
+  "ipa": "/steɪk/",
+  "pos": "n.",
+  "zh": "牛排",
+  "eg": "He ordered a steak for dinner.",
+  "ezh": "他晚餐点了一份牛排。",
+  "conf": "易混 stake（利害关系）"
+ },
+ {
+  "w": "statute",
+  "ipa": "/ˈstætʃuːt/",
+  "pos": "n.",
+  "zh": "法规；成文法",
+  "eg": "The new statute took effect last month.",
+  "ezh": "新法规上个月生效。",
+  "conf": "易混 statue（雕像）"
+ },
+ {
+  "w": "statue",
+  "ipa": "/ˈstætʃuː/",
+  "pos": "n.",
+  "zh": "雕像",
+  "eg": "There is a statue of the poet in the park.",
+  "ezh": "公园里有一座诗人的雕像。",
+  "conf": "易混 statute（法规）"
+ },
+ {
+  "w": "straight",
+  "ipa": "/streɪt/",
+  "pos": "adj./adv.",
+  "zh": "直的；直接地",
+  "eg": "Draw a straight line here.",
+  "ezh": "在这里画一条直线。",
+  "conf": "易混 strait（海峡）"
+ },
+ {
+  "w": "strait",
+  "ipa": "/streɪt/",
+  "pos": "n.",
+  "zh": "海峡；困境",
+  "eg": "The ship passed through the strait.",
+  "ezh": "船通过了海峡。",
+  "conf": "易混 straight（直的）"
+ },
+ {
+  "w": "suite",
+  "ipa": "/swiːt/",
+  "pos": "n.",
+  "zh": "套房；一套（家具等）",
+  "eg": "They booked a suite at the hotel.",
+  "ezh": "他们在酒店订了一间套房。",
+  "conf": "易混 sweet（甜的）"
+ },
+ {
+  "w": "tier",
+  "ipa": "/tɪə(r)/",
+  "pos": "n.",
+  "zh": "层；等级",
+  "eg": "The seats are arranged in tiers.",
+  "ezh": "座位分层排列。",
+  "conf": "易混 tear（眼泪）"
+ },
+ {
+  "w": "thorough",
+  "ipa": "/ˈθʌrə/",
+  "pos": "adj.",
+  "zh": "彻底的；周密的",
+  "eg": "The doctor gave him a thorough examination.",
+  "ezh": "医生给他做了全面检查。",
+  "conf": "易混 through（穿过）"
+ },
+ {
+  "w": "through",
+  "ipa": "/θruː/",
+  "pos": "prep./adv.",
+  "zh": "穿过；通过",
+  "eg": "The river runs through the city.",
+  "ezh": "河流穿过城市。",
+  "conf": "易混 thorough（彻底的）"
+ },
+ {
+  "w": "throne",
+  "ipa": "/θrəʊn/",
+  "pos": "n.",
+  "zh": "王座；王权",
+  "eg": "He sat on the throne for thirty years.",
+  "ezh": "他在位三十年。",
+  "conf": "易混 thrown（抛出）"
+ },
+ {
+  "w": "tide",
+  "ipa": "/taɪd/",
+  "pos": "n.",
+  "zh": "潮汐；潮流",
+  "eg": "The tide was coming in.",
+  "ezh": "潮水正在上涨。",
+  "conf": "易混 tied（系）"
+ },
+ {
+  "w": "tow",
+  "ipa": "/təʊ/",
+  "pos": "v./n.",
+  "zh": "拖；拽",
+  "eg": "A truck towed the broken car away.",
+  "ezh": "卡车把坏车拖走了。",
+  "conf": "易混 toe（脚趾）"
+ },
+ {
+  "w": "toe",
+  "ipa": "/təʊ/",
+  "pos": "n.",
+  "zh": "脚趾",
+  "eg": "He stubbed his toe on the door.",
+  "ezh": "他的脚趾撞到了门。",
+  "conf": "易混 tow（拖）"
+ },
+ {
+  "w": "vain",
+  "ipa": "/veɪn/",
+  "pos": "adj.",
+  "zh": "徒劳的；自负的",
+  "eg": "All our efforts were in vain.",
+  "ezh": "我们所有的努力都白费了。",
+  "conf": "易混 vein（血管）/ vane（风向标）"
+ },
+ {
+  "w": "vein",
+  "ipa": "/veɪn/",
+  "pos": "n.",
+  "zh": "血管；静脉；纹理",
+  "eg": "The nurse found a vein in his arm.",
+  "ezh": "护士在他手臂上找到了血管。",
+  "conf": "易混 vain（徒劳的）"
+ },
+ {
+  "w": "vane",
+  "ipa": "/veɪn/",
+  "pos": "n.",
+  "zh": "风向标；叶片",
+  "eg": "The weather vane pointed east.",
+  "ezh": "风向标指向东方。",
+  "conf": "易混 vain（徒劳的）"
+ },
+ {
+  "w": "veil",
+  "ipa": "/veɪl/",
+  "pos": "n./v.",
+  "zh": "面纱；掩饰",
+  "eg": "She wore a thin veil over her face.",
+  "ezh": "她脸上蒙着一层薄纱。",
+  "conf": "易混 vale（山谷）"
+ },
+ {
+  "w": "wail",
+  "ipa": "/weɪl/",
+  "pos": "v./n.",
+  "zh": "哀号；恸哭",
+  "eg": "The child wailed when his toy broke.",
+  "ezh": "玩具坏了，孩子大哭起来。",
+  "conf": "易混 whale（鲸）"
+ },
+ {
+  "w": "whale",
+  "ipa": "/weɪl/",
+  "pos": "n.",
+  "zh": "鲸",
+  "eg": "The blue whale is the largest animal on Earth.",
+  "ezh": "蓝鲸是地球上最大的动物。",
+  "conf": "易混 wail（哀号）"
+ },
+ {
+  "w": "waist",
+  "ipa": "/weɪst/",
+  "pos": "n.",
+  "zh": "腰；腰部",
+  "eg": "She tied a belt around her waist.",
+  "ezh": "她在腰间系了条腰带。",
+  "conf": "易混 waste（浪费）"
+ },
+ {
+  "w": "waste",
+  "ipa": "/weɪst/",
+  "pos": "v./n.",
+  "zh": "浪费；废物",
+  "eg": "Don’t waste water.",
+  "ezh": "别浪费水。",
+  "conf": "易混 waist（腰）"
+ },
+ {
+  "w": "waive",
+  "ipa": "/weɪv/",
+  "pos": "v.",
+  "zh": "放弃（权利）；免除",
+  "eg": "The bank agreed to waive the fee.",
+  "ezh": "银行同意免除这笔费用。",
+  "conf": "易混 wave（挥手）"
+ },
+ {
+  "w": "wary",
+  "ipa": "/ˈweəri/",
+  "pos": "adj.",
+  "zh": "谨慎的；警惕的",
+  "eg": "Be wary of strangers who offer you money.",
+  "ezh": "对给你钱的陌生人要警惕。",
+  "conf": "易混 weary（疲倦的）"
+ },
+ {
+  "w": "weary",
+  "ipa": "/ˈwɪəri/",
+  "pos": "adj.",
+  "zh": "疲倦的；厌倦的",
+  "eg": "She was weary after the long journey.",
+  "ezh": "长途旅行后她很疲倦。",
+  "conf": "易混 wary（谨慎的）"
+ },
+ {
+  "w": "weather",
+  "ipa": "/ˈweðə(r)/",
+  "pos": "n./v.",
+  "zh": "天气；经受住",
+  "eg": "The ship weathered the storm safely.",
+  "ezh": "船安全地经受住了风暴。",
+  "conf": "易混 whether（是否）"
+ },
+ {
+  "w": "whether",
+  "ipa": "/ˈweðə(r)/",
+  "pos": "conj.",
+  "zh": "是否；不管",
+  "eg": "I don’t know whether he will come.",
+  "ezh": "我不知道他是否会来。",
+  "conf": "易混 weather（天气）"
+ },
+ {
+  "w": "whine",
+  "ipa": "/waɪn/",
+  "pos": "v./n.",
+  "zh": "抱怨；呜咽",
+  "eg": "Stop whining about the work.",
+  "ezh": "别抱怨工作了。",
+  "conf": "易混 wine（葡萄酒）"
+ },
+ {
+  "w": "wine",
+  "ipa": "/waɪn/",
+  "pos": "n.",
+  "zh": "葡萄酒",
+  "eg": "They drank red wine with dinner.",
+  "ezh": "他们晚餐喝红酒。",
+  "conf": "易混 whine（抱怨）"
+ },
+ {
+  "w": "yoke",
+  "ipa": "/jəʊk/",
+  "pos": "n.",
+  "zh": "轭；束缚；枷锁",
+  "eg": "The farmers still use an ox yoke.",
+  "ezh": "农民仍在使用牛轭。",
+  "conf": "易混 yolk（蛋黄）"
+ },
+ {
+  "w": "yolk",
+  "ipa": "/jəʊk/",
+  "pos": "n.",
+  "zh": "蛋黄",
+  "eg": "Separate the yolk from the white.",
+  "ezh": "把蛋黄和蛋清分开。",
+  "conf": "易混 yoke（轭）"
+ }
+]
