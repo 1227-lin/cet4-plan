@@ -1,4 +1,4 @@
-name: 四级每日提醒
+name: 六级每日十词
 
 on:
   schedule:
@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 发送今日提醒
+      - name: 发送今日十词
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_AUTH: ${{ secrets.SMTP_AUTH }}
