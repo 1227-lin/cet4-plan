@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""四级每日提醒：在 GitHub Actions 上跑，每天把任务发到邮箱（或企业微信）。
+"""六级每日十词：在 GitHub Actions 上跑，每天把 10 个六级高频、易混淆的词发到邮箱。
 
 环境变量：
   SMTP_USER   发件邮箱（QQ 邮箱地址）
   SMTP_AUTH   QQ 邮箱 SMTP 授权码（不是密码）
   MAIL_TO     收件邮箱，留空则发给 SMTP_USER
   WECOM_KEY   企业微信群机器人 key（填了就走企业微信，忽略 SMTP）
-  FORCE_DATE  手动测试用：按指定日期生成，如 2026-10-23
+  FORCE_DATE  手动测试用：按指定日期生成，如 2026-12-18
 用法：python3 send.py [--dry]
 """
 
@@ -16,52 +16,47 @@ import os
 import smtplib
 import ssl
 import sys
-import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.header import Header
 from email.mime.text import MIMEText
 
 TZ = timezone(timedelta(hours=8))
-PLAN_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "plan.json")
+HERE = os.path.dirname(os.path.abspath(__file__))
+WORDS_FILE = os.path.join(HERE, "words.json")
+EPOCH = date(2026, 12, 18)   # 第 1 组的起始日
+BATCH = 10
 
 
-def load_plan():
-    with open(PLAN_FILE, encoding="utf-8") as f:
+def load_words():
+    with open(WORDS_FILE, encoding="utf-8") as f:
         return json.load(f)
 
 
-def pick_day(plan, date_str):
-    for d in plan["days"]:
-        if d["date"] == date_str:
-            return d
-    return None
+def pick_batch(words, day):
+    """按天轮转取 10 个，走完一轮再从头循环。"""
+    n = len(words)
+    idx = (day - EPOCH).days
+    start = (idx * BATCH) % n
+    return [words[(start + i) % n] for i in range(BATCH)]
 
 
-def compose(plan, day, today):
-    exam = datetime.strptime(plan["exam"], "%Y-%m-%d").replace(tzinfo=TZ)
-    left = max(0, (exam.date() - today.date()).days)
-    total = sum(t.get("min", 0) for t in day["tasks"])
-    n = len(day["tasks"])
-
-    lines = [
-        "四级倒计时 %d 天" % left,
-        "%s %s · %s" % (day["date"], day["wd"], day["phaseName"]),
-    ]
-    if n == 1:
-        lines.append("今天 1 件事，约 %d 分钟：" % total)
-    else:
-        lines.append("今天 %d 件事，约 %d 分钟：" % (n, total))
-    for i, t in enumerate(day["tasks"], 1):
-        if t.get("min"):
-            lines.append("%d) %s（%d 分钟）" % (i, t["label"], t["min"]))
-        else:
-            lines.append("%d) %s" % (i, t["label"]))
-    if day.get("tip"):
+def compose(words, today):
+    batch = pick_batch(words, today)
+    idx = (today - EPOCH).days
+    lines = ["六级每日十词 · %s（第 %d 组）" % (today.strftime("%Y-%m-%d"), idx + 1), ""]
+    for i, w in enumerate(batch, 1):
+        lines.append("%d. %s  %s  %s  %s" % (i, w["w"], w.get("ipa", ""), w.get("pos", ""), w["zh"]))
+        if w.get("eg"):
+            lines.append("   " + w["eg"])
+        if w.get("ezh"):
+            lines.append("   " + w["ezh"])
+        if w.get("conf"):
+            lines.append("   " + w["conf"])
         lines.append("")
-        lines.append("提示：" + day["tip"])
-
-    title = "四级 D-%d · %s · %d 件事" % (left, day["wd"], n)
+    groups = (len(words) + BATCH - 1) // BATCH
+    lines.append("—— 词库共 %d 词，本套第 %d / %d 组" % (len(words), (idx % groups) + 1, groups))
+    title = "六级十词 · %s" % today.strftime("%m-%d")
     return title, "\n".join(lines)
 
 
@@ -106,23 +101,14 @@ def send_wecom(body):
 
 def main():
     dry = "--dry" in sys.argv
-    plan = load_plan()
+    words = load_words()
 
     force = (os.environ.get("FORCE_DATE") or "").strip()
-    today = datetime.now(TZ)
-    date_str = force or today.strftime("%Y-%m-%d")
-    if force:
-        today = datetime.strptime(force, "%Y-%m-%d").replace(tzinfo=TZ)
+    today = date.today() if not force else datetime.strptime(force, "%Y-%m-%d").date()
+    if not force:
+        today = datetime.now(TZ).date()
 
-    day = pick_day(plan, date_str)
-    if not day:
-        if date_str > plan["exam"]:
-            print("考试已过（%s），不再提醒。" % plan["exam"])
-        else:
-            print("今天（%s）不在计划区间内，跳过。" % date_str)
-        return 0
-
-    title, body = compose(plan, day, today)
+    title, body = compose(words, today)
     print("=" * 40)
     print(title)
     print("-" * 40)
@@ -138,9 +124,7 @@ def main():
     elif os.environ.get("SMTP_USER", "").strip():
         send_smtp(title, body)
     else:
-        # 还没配置凭据：安静退出，避免每天报一次失败
-        print("未配置 SMTP_USER / WECOM_KEY，本次跳过（不算失败）。")
-        return 0
+        print("没有配置 WECOM_KEY 也没有 SMTP_USER，跳过发送")
     return 0
 
 
